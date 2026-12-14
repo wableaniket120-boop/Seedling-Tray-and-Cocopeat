@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Botanical & Soil Palette (60-30-10 discipline) */
+  --color-primary: #00450d;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1b5e20;
+
+  --color-secondary: #84532b;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #ffede3;
+  --color-on-secondary-container: #4d2602;
+
+  --color-surface: #fafbf8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f3f4f1;
+  --color-surface-container: #edeeeb;
+  --color-surface-container-high: #e2e3e0;
+  --color-on-surface: #191c1b;
+  --color-surface-variant: #dce5d6;
+  --color-on-surface-variant: #41493e;
+  --color-outline: #717a6d;
+  --color-outline-variant: #c0c9bb;
+
+  --color-error: #ba1a1a;
+  --color-whatsapp: #0d6e63;
+  --color-on-whatsapp: #ffffff;
+
+  /* 2 + 1 Typography System */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-spec: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Shree Technologies",
+  "description": "Agricultural products supplier in Baramati, Maharashtra supplying Seedling Trays (42, 60, 70, 102, 104, 126 Cells) and Prakruthi Loose Cocopeat for farmers, nurseries, and horticulture growers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
